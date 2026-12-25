@@ -2,6 +2,10 @@
 
 My accepted solutions to [LeetCode](https://leetcode.com) problems, collected as I practise data structures and algorithms.
 
+## Profile
+
+- **LeetCode:** [abhinaymhatre1234](https://leetcode.com/u/abhinaymhatre1234/)
+
 ## How this repo works
 
 Solutions are synced automatically with the [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0) browser extension. When a submission is accepted on LeetCode, the extension pushes the code to this repository.
