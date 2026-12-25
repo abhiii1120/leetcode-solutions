@@ -1,2 +1,24 @@
-# leetcode-solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Solutions
+
+My accepted solutions to [LeetCode](https://leetcode.com) problems, collected as I practise data structures and algorithms.
+
+## How this repo works
+
+Solutions are synced automatically with the [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0) browser extension. When a submission is accepted on LeetCode, the extension pushes the code to this repository.
+
+## Structure
+
+Each problem has its own folder, typically containing:
+
+- the problem description (`README.md`)
+- my solution, in the language I used
+
+## Goals
+
+- Practise problem solving consistently
+- Get comfortable with common patterns such as two pointers, sliding window, binary search, trees, graphs and dynamic programming
+- Keep a record I can revise before interviews
+
+## Note
+
+Problem statements belong to LeetCode. The solutions are my own practice work and may not be optimal.
