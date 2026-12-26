@@ -26,3 +26,23 @@ Each problem has its own folder, typically containing:
 ## Note
 
 Problem statements belong to LeetCode. The solutions are my own practice work and may not be optimal.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Hash Table
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+<!---LeetCode Topics End-->
