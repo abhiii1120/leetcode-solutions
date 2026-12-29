@@ -33,6 +33,7 @@ Problem statements belong to LeetCode. The solutions are my own practice work an
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/abhiii1120/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,4 +55,12 @@ Problem statements belong to LeetCode. The solutions are my own practice work an
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/abhiii1120/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/abhiii1120/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
+## Matrix
+|  |
+| ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/abhiii1120/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
