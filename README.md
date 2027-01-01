@@ -70,4 +70,12 @@ Problem statements belong to LeetCode. The solutions are my own practice work an
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhiii1120/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abhiii1120/leetcode-solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abhiii1120/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
