@@ -38,6 +38,7 @@ Problem statements belong to LeetCode. The solutions are my own practice work an
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhiii1120/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhiii1120/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/abhiii1120/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
@@ -56,6 +57,7 @@ Problem statements belong to LeetCode. The solutions are my own practice work an
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhiii1120/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhiii1120/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/abhiii1120/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
